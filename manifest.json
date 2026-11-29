@@ -1,5 +1,5 @@
 {
-    "latest":  66,
+    "latest":  67,
     "base":  51,
     "android":  [
                     {
@@ -91,6 +91,12 @@
                         "file":  "android/patch_66.pck",
                         "size":  9629304,
                         "sha256":  "90802abcd74e0ed2ccd9d3527fa386f4c9c9e5aa2e2280915b9a4eadb7b4e9c9"
+                    },
+                    {
+                        "n":  67,
+                        "file":  "android/patch_67.pck",
+                        "size":  7244684,
+                        "sha256":  "65d6f52f03132ed62cf8be6e75833d378f1ce905e900a62764d2b848d7268f16"
                     }
                 ],
     "windows":  [
@@ -183,6 +189,12 @@
                         "file":  "windows/patch_66.pck",
                         "size":  9629304,
                         "sha256":  "63e276b26909ce17b4b8c7562270fca729b848bd2e9337102c0d83cf69e4f295"
+                    },
+                    {
+                        "n":  67,
+                        "file":  "windows/patch_67.pck",
+                        "size":  7244684,
+                        "sha256":  "65d6f52f03132ed62cf8be6e75833d378f1ce905e900a62764d2b848d7268f16"
                     }
                 ]
 }
